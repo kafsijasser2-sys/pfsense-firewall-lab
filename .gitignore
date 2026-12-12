@@ -1,0 +1,15 @@
+# VM files and installers
+*.iso
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.nvram
+# Secrets: pfSense backups, VPN profiles, keys
+config*.xml
+*.ovpn
+*.p12
+*.key
+*.pem
+*.crt
+openvpn*.exe
