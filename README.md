@@ -23,3 +23,12 @@ Installation and configuration of a pfSense firewall in VMware Workstation, with
 ## Files
 
 - `pfSense.gns3`: GNS3 topology. The VMs are not included, so update the `vmx_path` values to match your machine.
+
+## Results
+All five rules were tested and work.
+
+![Topology](screenshots/topology.png)
+![LAN rule ](screenshots/lan-rule.png)
+![LAN rule 2](screenshots/lan-rule2.png)
+![LAN rule 3](screenshots/lan-rule3.png) 
+![Web server access](screenshots/web-test.png)
